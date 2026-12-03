@@ -1,5 +1,5 @@
 #!/bin/bash
-CLI_VERSION=1.20.2
+CLI_VERSION=1.30.3
 rm -rf ./bin && mkdir ./bin
 
 

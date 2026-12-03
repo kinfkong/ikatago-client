@@ -5,12 +5,12 @@
 
 ## 下载ikagato客户端
 
-* [Windows 64bit版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-win64.zip) 
-* [Linux版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-linux.zip) 
-* [Linux ARM64版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-linux-arm64.zip) 
-* [Mac OSX Intel版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-mac-osx.zip) 
-* [Mac OSX Apple Silicon版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-mac-osx-arm64.zip) 
-* [Windows 32bit版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.20.2/ikatago-1.20.2-win32.zip) (不要下载这个，除非你真的系统是32bit) 
+* [Windows 64bit版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-win64.zip) 
+* [Linux版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-linux.zip) 
+* [Linux ARM64版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-linux-arm64.zip) 
+* [Mac OSX Intel版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-mac-osx.zip) 
+* [Mac OSX Apple Silicon版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-mac-osx-arm64.zip) 
+* [Windows 32bit版本下载](https://github.com/kinfkong/ikatago-client/releases/download/v1.30.3/ikatago-1.30.3-win32.zip) (不要下载这个，除非你真的系统是32bit) 
 
 ## 用法 
 

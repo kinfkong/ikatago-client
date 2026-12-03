@@ -14,7 +14,7 @@ import (
 )
 
 const (
-	AppVersion = "1.20.2"
+	AppVersion = "1.30.3"
 )
 
 var opts = model.AllOpts{}
